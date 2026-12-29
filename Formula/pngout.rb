@@ -1,8 +1,8 @@
 class Pngout < Formula
     desc "Ken Silverman's PNG optimisation utility"
     homepage "https://www.jonof.id.au/kenutils"
-    url "https://www.jonof.id.au/files/kenutils/pngout-20230322-mac.zip"
-    sha256 "2e3eb79345206040ae3a0d0d0ecfe9ad01d92fe5002b8a1676a65632a56840e1"
+    url "https://www.jonof.id.au/files/kenutils/pngout-20261230-mac.zip"
+    sha256 "2586867bc85e366a073483829275a37a9d8e00be70ec382327a04a5178156567"
 
     def install
         mkdir_p "#{prefix}/bin"
